@@ -4,6 +4,7 @@
 
 # NodeJS - Domo API SDK
 [![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](http://www.opensource.org/licenses/MIT)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-node-sdk.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-node-sdk?ref=badge_shield)
 
 ### About
 
@@ -48,3 +49,7 @@
 * Multiple API Clients can be used by instantiating multiple SDK clients
 * Authentication with the Domo API is handled automatically by the SDK
 * If you encounter a 'Not Allowed' error, this is a permissions issue. Please speak with your Domo Administrator.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-node-sdk.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdomoinc%2Fdomo-node-sdk?ref=badge_large)
